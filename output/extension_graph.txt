@@ -1,0 +1,40 @@
+
+======================================================================
+TIER 3: EXTENSION RELATIONSHIP GRAPH (Text Format)
+======================================================================
+Extensions sharing instructions:
+
+rv64_zkn             <--[ 16 shared]--> rv64_zk
+rv_zkn               <--[ 15 shared]--> rv_zk
+rv_zkn               <--[ 11 shared]--> rv_zks
+rv_zks               <--[ 11 shared]--> rv_zk
+rv_zvkned            <--[ 11 shared]--> rv_zvkn
+rv32_zk              <--[ 10 shared]--> rv32_zkn
+rv_zvkn              <--[  9 shared]--> rv_zvbb
+rv_zvkn              <--[  9 shared]--> rv_zvks
+rv_zvbb              <--[  9 shared]--> rv_zvks
+rv_zkn               <--[  7 shared]--> rv_zbkb
+rv_zks               <--[  7 shared]--> rv_zbkb
+rv_zk                <--[  7 shared]--> rv_zbkb
+rv32_zk              <--[  6 shared]--> rv32_zknh
+rv32_zkn             <--[  6 shared]--> rv32_zknh
+rv64_zknd            <--[  5 shared]--> rv64_zkn
+rv64_zknd            <--[  5 shared]--> rv64_zk
+rv64_zkn             <--[  5 shared]--> rv64_zbkb
+rv64_zkn             <--[  5 shared]--> rv64_zks
+rv64_zk              <--[  5 shared]--> rv64_zbkb
+rv64_zk              <--[  5 shared]--> rv64_zks
+rv_zbb               <--[  5 shared]--> rv_zkn
+rv_zbb               <--[  5 shared]--> rv_zks
+rv_zbb               <--[  5 shared]--> rv_zk
+rv_zbb               <--[  5 shared]--> rv_zbkb
+rv64_zbkb            <--[  5 shared]--> rv64_zks
+rv64_zkn             <--[  4 shared]--> rv64_zkne
+rv64_zkn             <--[  4 shared]--> rv64_zbb
+rv64_zkn             <--[  4 shared]--> rv64_zknh
+rv64_zk              <--[  4 shared]--> rv64_zkne
+rv64_zk              <--[  4 shared]--> rv64_zbb
+
+... and 27 more connections
+
+Total connections: 57
