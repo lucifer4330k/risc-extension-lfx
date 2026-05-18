@@ -1,0 +1,10 @@
+# Core dependencies
+# No external dependencies required for basic functionality
+
+# Optional dependencies for enhanced visualization
+networkx>=3.0
+matplotlib>=3.5.0
+
+# Development dependencies
+pytest>=7.0.0
+pytest-cov>=4.0.0
